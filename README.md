@@ -1,5 +1,11 @@
 # FaceUnlock
 
+[![Release build](https://github.com/islambazlamit/FaceUnlock/actions/workflows/release.yml/badge.svg)](https://github.com/islambazlamit/FaceUnlock/actions/workflows/release.yml)
+[![Latest release](https://img.shields.io/github/v/release/islambazlamit/FaceUnlock?label=download)](https://github.com/islambazlamit/FaceUnlock/releases/latest)
+![macOS 14+](https://img.shields.io/badge/macOS-14%2B-black?logo=apple)
+![Swift](https://img.shields.io/badge/Swift-5.9%2B-orange?logo=swift)
+[![License: MIT](https://img.shields.io/badge/license-MIT-green.svg)](LICENSE)
+
 A macOS menu bar app that unlocks your Mac with your face, using the built in webcam. Touch ID keeps working alongside it: whichever recognizes you first unlocks the Mac.
 
 Inspired by [glance](https://github.com/jonnyoo/glance).
@@ -23,7 +29,7 @@ If you start typing your password yourself, the face scan backs off.
 * Xcode command line tools (Swift 5.9 or later)
 * A Mac with a camera. Touch ID is optional.
 
-## Download
+## ⬇️ Download
 
 Get the latest `FaceUnlock-*.zip` from the [Releases page](https://github.com/islambazlamit/FaceUnlock/releases/latest), unzip it and move the app to Applications. It is not notarized, so the first time right click it and choose **Open**; the release notes explain the rest.
 
