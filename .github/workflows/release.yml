@@ -1,0 +1,29 @@
+# Builds FaceUnlock.app and publishes it as a GitHub release when a version tag (v1.2.3) is pushed.
+name: Release
+
+on:
+  push:
+    tags: ["v*"]
+
+permissions:
+  contents: write
+
+jobs:
+  release:
+    runs-on: macos-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      - name: Build universal app and zip
+        run: ./build.sh "$GITHUB_REF_NAME"
+
+      - name: Check the model loads
+        run: build/FaceUnlock.app/Contents/MacOS/FaceUnlock --selftest
+
+      - name: Publish release
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          gh release create "$GITHUB_REF_NAME" "build/FaceUnlock-${GITHUB_REF_NAME#v}.zip" \
+            --title "FaceUnlock $GITHUB_REF_NAME" \
+            --notes-file .github/release-notes.md

@@ -23,12 +23,18 @@ If you start typing your password yourself, the face scan backs off.
 * Xcode command line tools (Swift 5.9 or later)
 * A Mac with a camera. Touch ID is optional.
 
+## Download
+
+Get the latest `FaceUnlock-*.zip` from the [Releases page](https://github.com/islambazlamit/FaceUnlock/releases/latest), unzip it and move the app to Applications. It is not notarized, so the first time right click it and choose **Open**; the release notes explain the rest.
+
 ## Build and run
 
 ```bash
 ./build.sh
 open build/FaceUnlock.app
 ```
+
+`./build.sh v1.2.3` also writes `build/FaceUnlock-1.2.3.zip`. Pushing a tag like `v1.2.3` makes GitHub Actions build the app and publish it on the Releases page.
 
 On first launch:
 
