@@ -68,3 +68,7 @@ build/FaceUnlock.app/Contents/MacOS/FaceUnlock --selftest photo1.jpg photo2.jpg
 ## Credits
 
 The ArcFace model in `Models/ArcFace.mlpackage` is glance's Core ML conversion of InsightFace's `w600k_mbf` model. glance is MIT licensed; see [Models/LICENSE-glance](Models/LICENSE-glance). InsightFace's pretrained models have their own license terms, which say they are for non commercial research use.
+
+## License
+
+MIT, see [LICENSE](LICENSE). The bundled model keeps its own terms, listed under Credits.
